@@ -10,3 +10,30 @@
 .boton1{
     background-color: #FF8C00;
 }
+
+
+.img-carrusel {
+    height: 500px; /* Aquí controlas qué tan largo es hacia abajo */
+    object-fit: cover;
+}
+
+.fondo-menu-puestos{
+    background-color: rgb(0,151,108);
+
+}
+
+.fondo-contac{
+    background-color:darkgreen;
+}
+
+.fondo-preguntas{
+    background-color: khaki;
+}
+
+.boton-pregunta{
+    background-color: bisque;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+}
